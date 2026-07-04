@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+        rel="stylesheet">
+    <!-- Google Fonts -->
+
+    <!-- CSS Link -->
+    <link rel="stylesheet" href="./css/style.css">
+    <!-- CSS Link -->
+    <title>Article Blog</title>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <a class="logo" href="#astuces">Blog Web</a>
+
+            <ul>
+                <li><a href="#astuces">Astuces Web</a></li>
+                <li><a href="#learning">Apprendre A Coder</a></li>
+                <li><a href="#tech">Parcours tech</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="layout">
+        <aside>
+            <h2>Articles Similaires</h2>
+            <div class="aside-wrapper">
+                <div class="aside-card">
+                    <figure>
+                        <img src="./img/bureau.webp" alt="article 1" width="200" height="150">
+                        <figcaption>Caption</figcaption>
+                    </figure>
+                    <h3>10 astuces de développement web</h3>
+                </div>
+
+                <div class="aside-card">
+                    <figure>
+                        <img src="./img/office.webp" alt="team" width="200" height="150">
+                        <figcaption>Caption</figcaption>
+                    </figure>
+                    <h3>Pourquoi apprendre à coder</h3>
+                </div>
+
+                <div class="aside-card">
+                    <figure>
+                        <img src="./img/crowd.jpeg" alt="foule" width="200" height="150">
+                        <figcaption>Caption</figcaption>
+                    </figure>
+                    <h3>Mon parcours tech personnel</h3>
+                </div>
+            </div>
+        </aside>
+        <main>
+            <!-- Article 1 -->
+            <article>
+                <!-- Article Title -->
+                <h1>Collaborer efficacement dans un environnement Agile</h1>
+                <div class="article-wrapper">
+                    <div class="info">
+                        <ul class="info-list">
+                            <li>Par: <span class="author">Val Pedro</span></li>
+                            <li>Date: 10 Juin 2026</li>
+                            <li>Tag: Dev Web</li>
+                            <li>Duree: 5 min</li>
+                        </ul>
+                    </div>
+
+                    <!-- Article Picture -->
+                    <figure>
+                        <img class="article-img" src="./img/bureau.webp" alt="office">
+                        <figcaption>Bla bla bla</figcaption>
+                    </figure>
+
+                    <!-- Article Body -->
+                    <blockquote>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Mollitia, ipsum? Officiis
+                        reiciendis fuga voluptatum eligendi quo nihil sequi ea numquam repellendus? Eligendi, autem.
+                        Obcaecati vero at voluptates quos temporibus dolore aliquid dolores facere! Ipsam, cupiditate.
+                        Vitae iure voluptas quidem! Ipsam adipisci reprehenderit quo! Cumque voluptas dicta
+                        reprehenderit unde nam explicabo?</blockquote>
+
+                    <!-- Article Table -->
+                    <table>
+                        <!-- Table Header -->
+                        <thead>
+                            <tr>
+                                <th>Avantages</th>
+                                <th>Incovenients</th>
+                                <th>Conclusion</th>
+                            </tr>
+                        </thead>
+
+                        <!-- Table body -->
+                        <tbody>
+                            <tr>
+                                <td>Avantages 1</td>
+                                <td>Incovenients 1</td>
+                                <td>Premiere conclusion.</td>
+                            </tr>
+                            <tr>
+                                <td>Avantages 2</td>
+                                <td>Incovenients 2</td>
+                                <td>Premiere conclusion.</td>
+                            </tr>
+                            <tr>
+                                <td>Avantages 3</td>
+                                <td>Incovenients 3</td>
+                                <td>Premiere conclusion.</td>
+                            </tr>
+                        </tbody>
+
+                    </table>
+
+                    <!-- Article paragraph -->
+                    <p>En faisant ceci vous serez capable de suivre ceci cela , vous savez</p>
+
+
+                    <!-- Article Comment -->
+
+                    <div class="comment-wrapper">
+                        <h2>Commentaires</h2>
+                        <div class="single-comment">
+                            <div class="avatar">
+                                <img class="comment-img" src="./img/man.webp" alt="Homme">
+                            </div>
+                            <div class="info">
+                                <h4 class="name">Yung Gunna</h4>
+                                <p>Voici le fameux commentaire</p>
+                            </div>
+                        </div>
+                        <div class="single-comment">
+                            <div class="avatar">
+                                <img class="comment-img" src="./img/homme.webp" alt="Femme">
+                            </div>
+                            <div class="info">
+                                <h4 class="name">Yung Gunna</h4>
+                                <p>Voici le fameux commentaire</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form-wrapper">
+                        <h2>Laissez un commentaire</h2>
+                        <form action="">
+                            <label for="name">Nom:</label>
+                            <input type="text" name="name" placeholder="Tapez votre nom">
+                            <label for="email">Email:</label>
+                            <input type="email" name="email" placeholder="Tapez votre email">
+                            <label for="comments">Commentaire</label>
+                            <textarea name="comments" id="comments" cols="30" rows="5"></textarea>
+                            <button type="submit">Commenter</button>
+                        </form>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Article 2 -->
+            <article>
+                <!-- Article Title -->
+                <h1>Travailler dans un projet Agile</h1>
+                <div class="article-wrapper">
+                    <div class="info">
+                        <ul class="info-list">
+                            <li>Par: <span class="author">Val Pedro</span></li>
+                            <li>Date: 10 Juin 2026</li>
+                            <li>Tag: Dev Web</li>
+                            <li>Duree: 5 min</li>
+                        </ul>
+                    </div>
+
+                    <!-- Article Picture -->
+                    <figure>
+                        <img class="article-img" src="./img/office.webp" alt="office">
+                        <figcaption>Bla bla bla</figcaption>
+                    </figure>
+
+                    <!-- Article Body -->
+                    <blockquote>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Mollitia, ipsum? Officiis
+                        reiciendis fuga voluptatum eligendi quo nihil sequi ea numquam repellendus? Eligendi, autem.
+                        Obcaecati vero at voluptates quos temporibus dolore aliquid dolores facere! Ipsam, cupiditate.
+                        Vitae iure voluptas quidem! Ipsam adipisci reprehenderit quo! Cumque voluptas dicta
+                        reprehenderit unde nam explicabo?</blockquote>
+
+                    <!-- Article Table -->
+                    <table>
+                        <!-- Table Header -->
+                        <thead>
+                            <tr>
+                                <th>Avantages</th>
+                                <th>Incovenients</th>
+                                <th>Conclusion</th>
+                            </tr>
+                        </thead>
+
+                        <!-- Table body -->
+                        <tbody>
+                            <tr>
+                                <td>Avantages 1</td>
+                                <td>Incovenients 1</td>
+                                <td>Premiere conclusion.</td>
+                            </tr>
+                            <tr>
+                                <td>Avantages 2</td>
+                                <td>Incovenients 2</td>
+                                <td>Premiere conclusion.</td>
+                            </tr>
+                            <tr>
+                                <td>Avantages 3</td>
+                                <td>Incovenients 3</td>
+                                <td>Premiere conclusion.</td>
+                            </tr>
+                        </tbody>
+
+                    </table>
+
+                    <!-- Article paragraph -->
+                    <p>En faisant ceci vous serez capable de suivre ceci cela , vous savez</p>
+
+
+                    <!-- Article Comment -->
+
+                    <div class="comment-wrapper">
+                        <h2>Commentaires</h2>
+                        <div class="single-comment">
+                            <div class="avatar">
+                                <img class="comment-img" src="./img/man.webp" alt="Homme">
+                            </div>
+                            <div class="info">
+                                <h4 class="name">Yung Gunna</h4>
+                                <p>Voici le fameux commentaire</p>
+                            </div>
+                        </div>
+                        <div class="single-comment">
+                            <div class="avatar">
+                                <img class="comment-img" src="./img/homme.webp" alt="Femme">
+                            </div>
+                            <div class="info">
+                                <h4 class="name">Yung Gunna</h4>
+                                <p>Voici le fameux commentaire</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form-wrapper">
+                        <h2>Laissez un commentaire</h2>
+                        <form action="">
+                            <label for="name">Nom:</label>
+                            <input type="text" name="name" placeholder="Tapez votre nom">
+                            <label for="email">Email:</label>
+                            <input type="email" name="email" placeholder="Tapez votre email">
+                            <label for="comments">Commentaire</label>
+                            <textarea name="comments" id="comments" cols="30" rows="5"></textarea>
+                            <button type="submit">Commenter</button>
+                        </form>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Article 3 -->
+            <article>
+                <!-- Article Title -->
+                <h1>Presenter son projet</h1>
+                <div class="article-wrapper">
+                    <div class="info">
+                        <ul class="info-list">
+                            <li>Par: <span class="author">Val Pedro</span></li>
+                            <li>Date: 10 Juin 2026</li>
+                            <li>Tag: Dev Web</li>
+                            <li>Duree: 5 min</li>
+                        </ul>
+                    </div>
+
+                    <!-- Article Picture -->
+                    <figure>
+                        <img class="article-img" src="./img/crowd.jpeg" alt="office">
+                        <figcaption>Bla bla bla</figcaption>
+                    </figure>
+
+                    <!-- Article Body -->
+                    <blockquote>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Mollitia, ipsum? Officiis
+                        reiciendis fuga voluptatum eligendi quo nihil sequi ea numquam repellendus? Eligendi, autem.
+                        Obcaecati vero at voluptates quos temporibus dolore aliquid dolores facere! Ipsam, cupiditate.
+                        Vitae iure voluptas quidem! Ipsam adipisci reprehenderit quo! Cumque voluptas dicta
+                        reprehenderit unde nam explicabo?</blockquote>
+
+                    <!-- Article Table -->
+                    <table>
+                        <!-- Table Header -->
+                        <thead>
+                            <tr>
+                                <th>Avantages</th>
+                                <th>Incovenients</th>
+                                <th>Conclusion</th>
+                            </tr>
+                        </thead>
+
+                        <!-- Table body -->
+                        <tbody>
+                            <tr>
+                                <td>Avantages 1</td>
+                                <td>Incovenients 1</td>
+                                <td>Premiere conclusion.</td>
+                            </tr>
+                            <tr>
+                                <td>Avantages 2</td>
+                                <td>Incovenients 2</td>
+                                <td>Premiere conclusion.</td>
+                            </tr>
+                            <tr>
+                                <td>Avantages 3</td>
+                                <td>Incovenients 3</td>
+                                <td>Premiere conclusion.</td>
+                            </tr>
+                        </tbody>
+
+                    </table>
+
+                    <!-- Article paragraph -->
+                    <p>En faisant ceci vous serez capable de suivre ceci cela , vous savez</p>
+
+
+                    <!-- Article Comment -->
+
+                    <div class="comment-wrapper">
+                        <h2>Commentaires</h2>
+                        <div class="single-comment">
+                            <div class="avatar">
+                                <img class="comment-img" src="./img/man.webp" alt="Homme">
+                            </div>
+                            <div class="info">
+                                <h4 class="name">Yung Gunna</h4>
+                                <p>Voici le fameux commentaire</p>
+                            </div>
+                        </div>
+                        <div class="single-comment">
+                            <div class="avatar">
+                                <img class="comment-img" src="./img/homme.webp" alt="Femme">
+                            </div>
+                            <div class="info">
+                                <h4 class="name">Yung Gunna</h4>
+                                <p>Voici le fameux commentaire</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form-wrapper">
+                        <h2>Laissez un commentaire</h2>
+                        <form action="">
+                            <label for="name">Nom:</label>
+                            <input type="text" name="name" placeholder="Tapez votre nom">
+                            <label for="email">Email:</label>
+                            <input type="email" name="email" placeholder="Tapez votre email">
+                            <label for="comments">Commentaire</label>
+                            <textarea name="comments" id="comments" cols="30" rows="5"></textarea>
+                            <button type="submit">Commenter</button>
+                        </form>
+                    </div>
+                </div>
+            </article>
+
+        </main>
+    </div>
+</body>
+
+</html>
